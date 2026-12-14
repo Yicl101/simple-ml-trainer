@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行产物
+plots/
+
+# IDE / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
